@@ -1,0 +1,7 @@
+<resources>
+    <style name="Theme.ImranNotepad" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:statusBarColor">@color/indigo</item>
+        <item name="android:navigationBarColor">@color/indigo</item>
+        <item name="android:windowBackground">@color/indigo</item>
+    </style>
+</resources>
